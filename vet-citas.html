@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Citas – My Vet Veterinario</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page dashboard-page active">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-icon">🐾</div>
+          <span class="brand-name"
+            >My<span style="color: var(--blue)">Vet</span></span
+          >
+        </div>
+        <div class="sidebar-section">Mi agenda</div>
+        <a
+          class="nav-item"
+          onclick="window.location.href = 'veterinarioDasboard.html'"
+          ><span class="nav-icon">🏠</span> Inicio</a
+        >
+        <a class="nav-item active"
+          ><span class="nav-icon">📅</span> Mis citas</a
+        >
+        <div class="sidebar-section">Clínica</div>
+        <a
+          class="nav-item"
+          onclick="window.location.href = 'vet-consultas.html'"
+          ><span class="nav-icon">💬</span> Consultas</a
+        >
+        <div class="sidebar-footer">
+          <div class="user-chip">
+            <div class="avatar">VT</div>
+            <div class="user-info">
+              <div class="uname">Dra. Sofía Gómez</div>
+              <div class="urole">Veterinaria</div>
+            </div>
+          </div>
+          <button
+            class="btn btn-danger btn-block"
+            onclick="window.location.href = 'loggin.html'"
+          >
+            🚪 Cerrar sesión
+          </button>
+        </div>
+      </aside>
+      <div class="main-content">
+        <div class="topbar">
+          <h2>📅 Mis Citas</h2>
+          <div class="topbar-actions">
+            <button class="icon-btn">🔔</button>
+            <div class="avatar" style="cursor: default">VT</div>
+          </div>
+        </div>
+        <div class="content-body">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">📅</div>
+              <div class="stat-label">Total hoy</div>
+              <div class="stat-value">7</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">⏳</div>
+              <div class="stat-label">Pendientes</div>
+              <div class="stat-value">5</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">✅</div>
+              <div class="stat-label">Atendidas</div>
+              <div class="stat-value">2</div>
+            </div>
+          </div>
+          <div class="filter-bar">
+            <input
+              type="text"
+              placeholder="🔍 Buscar mascota o propietario..."
+            />
+            <select>
+              <option>Todos los estados</option>
+              <option>Pendiente</option>
+              <option>En atención</option>
+              <option>Atendida</option>
+            </select>
+          </div>
+          <div class="section-card">
+            <h3>📋 Lista de citas de hoy</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Hora</th>
+                  <th>Mascota</th>
+                  <th>Propietario</th>
+                  <th>Motivo</th>
+                  <th>Estado</th>
+                  <th>Acción</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>08:00</strong></td>
+                  <td>🐶 Luna</td>
+                  <td>Carlos Pérez</td>
+                  <td>Control anual</td>
+                  <td><span class="badge badge-green">Atendida</span></td>
+                  <td>
+                    <span style="color: var(--gray-400); font-size: 0.82rem"
+                      >✔ Completada</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>08:30</strong></td>
+                  <td>🐱 Michi</td>
+                  <td>Ana Torres</td>
+                  <td>Vacunación</td>
+                  <td><span class="badge badge-green">Atendida</span></td>
+                  <td>
+                    <span style="color: var(--gray-400); font-size: 0.82rem"
+                      >✔ Completada</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>09:00</strong></td>
+                  <td>🐶 Rocky</td>
+                  <td>Juan Díaz</td>
+                  <td>Revisión piel</td>
+                  <td><span class="badge badge-blue">En atención</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-primary">🩺 Atender</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>09:30</strong></td>
+                  <td>🐱 Mishi</td>
+                  <td>Laura Ríos</td>
+                  <td>Control general</td>
+                  <td><span class="badge badge-yellow">Pendiente</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-primary">🩺 Atender</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>10:00</strong></td>
+                  <td>🐶 Max</td>
+                  <td>Pedro López</td>
+                  <td>Emergencia digestiva</td>
+                  <td><span class="badge badge-yellow">Pendiente</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-primary">🩺 Atender</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>10:30</strong></td>
+                  <td>🐦 Kiwi</td>
+                  <td>Sofía Ruiz</td>
+                  <td>Revisión de plumas</td>
+                  <td><span class="badge badge-yellow">Pendiente</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-primary">🩺 Atender</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>11:00</strong></td>
+                  <td>🐶 Bobby</td>
+                  <td>Luis Mora</td>
+                  <td>Cirugía menor</td>
+                  <td><span class="badge badge-yellow">Pendiente</span></td>
+                  <td>
+                    <button class="btn btn-sm btn-primary">🩺 Atender</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

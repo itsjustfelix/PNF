@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consultas – My Vet</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page dashboard-page active">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-icon">🐾</div>
+          <span class="brand-name"
+            >My<span style="color: var(--blue)">Vet</span></span
+          >
+        </div>
+        <div class="sidebar-section">Mi espacio</div>
+        <a
+          class="nav-item"
+          onclick="window.location.href = 'propietarioDashboard.html'"
+          ><span class="nav-icon">🏠</span> Inicio</a
+        >
+        <a class="nav-item" onclick="window.location.href = 'propMasc.html'"
+          ><span class="nav-icon">🐾</span> Mis mascotas</a
+        >
+        <a class="nav-item" onclick="window.location.href = 'propCitas.html'"
+          ><span class="nav-icon">📅</span> Mis citas</a
+        >
+        <a class="nav-item active"
+          ><span class="nav-icon">📋</span> Historial médico</a
+        >
+        <div class="sidebar-footer">
+          <div class="sidebar-section">Cuenta</div>
+          <a class="nav-item"><span class="nav-icon">👤</span> Mi perfil</a>
+          <div class="user-chip">
+            <div class="avatar">CP</div>
+            <div class="user-info">
+              <div class="uname">Carlos Pérez</div>
+              <div class="urole">Propietario</div>
+            </div>
+          </div>
+          <button
+            class="btn btn-danger btn-block"
+            onclick="window.location.href = 'loggin.html'"
+          >
+            🚪 Cerrar sesión
+          </button>
+        </div>
+      </aside>
+      <div class="main-content">
+        <div class="topbar">
+          <h2>📋 Historial de Consultas</h2>
+          <div class="topbar-actions"><button class="icon-btn">🔔</button></div>
+        </div>
+        <div class="content-body">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">📋</div>
+              <div class="stat-label">Total consultas</div>
+              <div class="stat-value">6</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">🐶</div>
+              <div class="stat-label">Consultas Luna</div>
+              <div class="stat-value">3</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">🐱</div>
+              <div class="stat-label">Consultas Michi</div>
+              <div class="stat-value">3</div>
+            </div>
+          </div>
+          <div class="filter-bar">
+            <input
+              type="text"
+              placeholder="🔍 Buscar por mascota o diagnóstico..."
+            />
+            <select>
+              <option>Todas las mascotas</option>
+              <option>🐶 Luna</option>
+              <option>🐱 Michi</option>
+            </select>
+          </div>
+          <div class="section-card">
+            <h3>
+              📋 Consultas de mis mascotas
+              <span
+                style="
+                  font-weight: 400;
+                  color: var(--gray-700);
+                  font-size: 0.85rem;
+                "
+                >(6 resultados)</span
+              >
+            </h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Fecha</th>
+                  <th>Mascota</th>
+                  <th>Veterinario</th>
+                  <th>Diagnóstico</th>
+                  <th>Tratamiento</th>
+                  <th>PDF</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>17/04/2026</td>
+                  <td>🐶 Luna</td>
+                  <td style="font-size: 0.83rem">Dra. Sofía Gómez</td>
+                  <td>Otitis externa leve</td>
+                  <td style="color: var(--gray-700); font-size: 0.83rem">
+                    Gotas óticas 2x/día – 7 días
+                  </td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver PDF</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>05/04/2026</td>
+                  <td>🐱 Michi</td>
+                  <td style="font-size: 0.83rem">Dr. Luis Ramos</td>
+                  <td>Control de peso</td>
+                  <td style="color: var(--gray-700); font-size: 0.83rem">
+                    Dieta hipocalórica
+                  </td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver PDF</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>15/03/2026</td>
+                  <td>🐶 Luna</td>
+                  <td style="font-size: 0.83rem">Dra. Sofía Gómez</td>
+                  <td>Vacunación anual</td>
+                  <td style="color: var(--gray-700); font-size: 0.83rem">
+                    Vacuna polivalente + antirrábica
+                  </td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver PDF</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>02/03/2026</td>
+                  <td>🐱 Michi</td>
+                  <td style="font-size: 0.83rem">Dr. Luis Ramos</td>
+                  <td>Dermatitis leve</td>
+                  <td style="color: var(--gray-700); font-size: 0.83rem">
+                    Shampoo medicado 2x/semana
+                  </td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver PDF</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>10/02/2026</td>
+                  <td>🐶 Luna</td>
+                  <td style="font-size: 0.83rem">Dra. Sofía Gómez</td>
+                  <td>Revisión rutinaria</td>
+                  <td style="color: var(--gray-700); font-size: 0.83rem">
+                    Sin tratamiento indicado
+                  </td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver PDF</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>15/01/2026</td>
+                  <td>🐱 Michi</td>
+                  <td style="font-size: 0.83rem">Dr. Luis Ramos</td>
+                  <td>Desparasitación</td>
+                  <td style="color: var(--gray-700); font-size: 0.83rem">
+                    Antiparasitario oral dosis única
+                  </td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver PDF</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

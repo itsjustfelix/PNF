@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loggin</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="page-login" class="page active">
+      <div class="login-card" style="margin: auto">
+        <div class="login-logo">
+          <div class="brand-icon">🐾</div>
+          <span class="brand-name">My<span>Vet</span></span>
+        </div>
+        <h2>Bienvenido de nuevo</h2>
+        <p class="subtitle">Ingresa tus datos para acceder al sistema</p>
+
+        <div class="form-group">
+          <label>Correo electrónico</label>
+          <input type="email" placeholder="tucorreo@ejemplo.com" />
+        </div>
+        <div class="form-group">
+          <label>Contraseña</label>
+          <input type="password" placeholder="••••••••" />
+        </div>
+
+        <!-- Para el prototipo, tres botones de demo por rol -->
+        <button
+          class="btn btn-primary btn-block"
+          style="margin-bottom: 10px"
+          onclick="window.location.href = 'adminDashboard.html'"
+        >
+          Ingresar como Admin
+        </button>
+        <button
+          class="btn btn-secondary btn-block"
+          style="margin-bottom: 10px"
+          onclick="window.location.href = 'veterinarioDasboard.html'"
+        >
+          Ingresar como Veterinario
+        </button>
+        <button
+          class="btn btn-outline btn-block"
+          onclick="window.location.href = 'propietarioDashboard.html'"
+        >
+          Ingresar como Propietario
+        </button>
+
+        <div class="login-footer" style="margin-top: 28px">
+          ¿No tienes cuenta?
+          <a onclick="alert('Pantalla de registro – próximamente')"
+            >Regístrate aquí</a
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

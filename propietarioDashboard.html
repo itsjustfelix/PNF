@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="page-owner" class="page dashboard-page active">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-icon">🐾</div>
+          <span class="brand-name"
+            >My<span style="color: var(--blue)">Vet</span></span
+          >
+        </div>
+
+        <div class="sidebar-section">Mi espacio</div>
+        <a
+          class="nav-item active"
+          onclick="window.location.href = 'propietarioDashboard.html'"
+          ><span class="nav-icon">🏠</span> Inicio</a
+        >
+        <a class="nav-item" onclick="window.location.href = 'propMasc.html'">
+          <span class="nav-icon">🐾</span> Mis mascotas
+        </a>
+        <a class="nav-item" onclick="window.location.href = 'propCitas.html'">
+          <span class="nav-icon">📅</span> Mis citas
+        </a>
+        <a class="nav-item" onclick="window.location.href = 'propCons.html'">
+          <span class="nav-icon">📋</span> Historial médico
+        </a>
+
+        <div class="sidebar-footer">
+          <div class="sidebar-section">Cuenta</div>
+          <a class="nav-item"><span class="nav-icon">👤</span> Mi perfil</a>
+          <div class="user-chip">
+            <div class="avatar">CP</div>
+            <div class="user-info">
+              <div class="uname">Carlos Pérez</div>
+              <div class="urole">Propietario</div>
+            </div>
+          </div>
+          <button
+            class="btn btn-danger btn-block"
+            onclick="window.location.href = 'loggin.html'"
+          >
+            🚪 Cerrar sesión
+          </button>
+        </div>
+      </aside>
+
+      <div class="main-content">
+        <div class="topbar">
+          <h2>Mi Panel</h2>
+          <div class="topbar-actions">
+            <button class="btn btn-primary">+ Agendar cita</button>
+          </div>
+        </div>
+        <div class="content-body">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">🐾</div>
+              <div class="stat-label">Mis mascotas</div>
+              <div class="stat-value">2</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">📅</div>
+              <div class="stat-label">Próxima cita</div>
+              <div class="stat-value" style="font-size: 1.1rem">Vie 21/04</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">💉</div>
+              <div class="stat-label">Vacunas al día</div>
+              <div class="stat-value">✔</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">📋</div>
+              <div class="stat-label">Consultas totales</div>
+              <div class="stat-value">12</div>
+            </div>
+          </div>
+
+          <div
+            style="
+              display: flex;
+              gap: 20px;
+              flex-wrap: wrap;
+              margin-bottom: 24px;
+            "
+          >
+            <div class="section-card" style="flex: 1; min-width: 220px">
+              <h3>🐶 Luna</h3>
+              <p
+                style="
+                  font-size: 0.85rem;
+                  color: var(--gray-700);
+                  margin: 8px 0;
+                "
+              >
+                Golden Retriever · 3 años
+              </p>
+              <p style="font-size: 0.82rem; margin-bottom: 12px">
+                Última visita: <strong>15/04/2026</strong>
+              </p>
+              <span class="badge badge-green">Vacunas al día</span>
+            </div>
+            <div class="section-card" style="flex: 1; min-width: 220px">
+              <h3>🐱 Michi</h3>
+              <p
+                style="
+                  font-size: 0.85rem;
+                  color: var(--gray-700);
+                  margin: 8px 0;
+                "
+              >
+                Gato Persa · 5 años
+              </p>
+              <p style="font-size: 0.82rem; margin-bottom: 12px">
+                Última visita: <strong>02/04/2026</strong>
+              </p>
+              <span class="badge badge-yellow">Revisión pendiente</span>
+            </div>
+          </div>
+
+          <div class="section-card">
+            <h3>📅 Próximas citas</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Mascota</th>
+                  <th>Veterinario</th>
+                  <th>Motivo</th>
+                  <th>Fecha</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>🐶 Luna</td>
+                  <td>Dra. Gómez</td>
+                  <td>Control anual</td>
+                  <td>21/04 – 10:00</td>
+                  <td><span class="badge badge-blue">Confirmada</span></td>
+                </tr>
+                <tr>
+                  <td>🐱 Michi</td>
+                  <td>Dr. Ramos</td>
+                  <td>Revisión piel</td>
+                  <td>28/04 – 09:30</td>
+                  <td><span class="badge badge-yellow">Pendiente</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

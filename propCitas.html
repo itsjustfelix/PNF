@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mis Citas – My Vet</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page dashboard-page active">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-icon">🐾</div>
+          <span class="brand-name"
+            >My<span style="color: var(--blue)">Vet</span></span
+          >
+        </div>
+        <div class="sidebar-section">Mi espacio</div>
+        <a
+          class="nav-item"
+          onclick="window.location.href = 'propietarioDashboard.html'"
+          ><span class="nav-icon">🏠</span> Inicio</a
+        >
+        <a class="nav-item" onclick="window.location.href = 'propMasc.html'"
+          ><span class="nav-icon">🐾</span> Mis mascotas</a
+        >
+        <a class="nav-item active"
+          ><span class="nav-icon">📅</span> Mis citas</a
+        >
+        <a class="nav-item" onclick="window.location.href = 'propCons.html'"
+          ><span class="nav-icon">📋</span> Historial médico</a
+        >
+        <div class="sidebar-footer">
+          <div class="sidebar-section">Cuenta</div>
+          <a class="nav-item"><span class="nav-icon">👤</span> Mi perfil</a>
+          <div class="user-chip">
+            <div class="avatar">CP</div>
+            <div class="user-info">
+              <div class="uname">Carlos Pérez</div>
+              <div class="urole">Propietario</div>
+            </div>
+          </div>
+          <button
+            class="btn btn-danger btn-block"
+            onclick="window.location.href = 'loggin.html'"
+          >
+            🚪 Cerrar sesión
+          </button>
+        </div>
+      </aside>
+      <div class="main-content">
+        <div class="topbar">
+          <h2>📅 Mis Citas</h2>
+          <div class="topbar-actions">
+            <button class="btn btn-primary">＋ Solicitar cita</button
+            ><button class="icon-btn">🔔</button>
+          </div>
+        </div>
+        <div class="content-body">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">📅</div>
+              <div class="stat-label">Total citas</div>
+              <div class="stat-value">4</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">⏳</div>
+              <div class="stat-label">Próximas</div>
+              <div class="stat-value">2</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">✅</div>
+              <div class="stat-label">Completadas</div>
+              <div class="stat-value">2</div>
+            </div>
+          </div>
+          <div class="filter-bar">
+            <input type="text" placeholder="🔍 Buscar mascota o motivo..." />
+            <select>
+              <option>Todos los estados</option>
+              <option>Confirmada</option>
+              <option>Pendiente</option>
+              <option>Completada</option>
+              <option>Cancelada</option>
+            </select>
+          </div>
+          <div class="section-card">
+            <h3>
+              📋 Listado de citas
+              <span
+                style="
+                  font-weight: 400;
+                  color: var(--gray-700);
+                  font-size: 0.85rem;
+                "
+                >(4 resultados)</span
+              >
+            </h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Fecha y hora</th>
+                  <th>Mascota</th>
+                  <th>Veterinario</th>
+                  <th>Motivo</th>
+                  <th>Estado</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong>21/04/2026</strong><br /><span
+                      style="color: var(--gray-700); font-size: 0.8rem"
+                      >10:00</span
+                    >
+                  </td>
+                  <td>🐶 Luna</td>
+                  <td>Dra. Gómez</td>
+                  <td>Control anual</td>
+                  <td><span class="badge badge-blue">Confirmada</span></td>
+                  <td>
+                    <div class="td-actions">
+                      <button class="btn btn-sm btn-secondary">✏️ Editar</button
+                      ><button class="btn btn-sm btn-danger">
+                        🗑️ Cancelar
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>28/04/2026</strong><br /><span
+                      style="color: var(--gray-700); font-size: 0.8rem"
+                      >09:30</span
+                    >
+                  </td>
+                  <td>🐱 Michi</td>
+                  <td>Dr. Ramos</td>
+                  <td>Revisión piel</td>
+                  <td><span class="badge badge-yellow">Pendiente</span></td>
+                  <td>
+                    <div class="td-actions">
+                      <button class="btn btn-sm btn-secondary">✏️ Editar</button
+                      ><button class="btn btn-sm btn-danger">
+                        🗑️ Cancelar
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>05/04/2026</strong><br /><span
+                      style="color: var(--gray-700); font-size: 0.8rem"
+                      >08:30</span
+                    >
+                  </td>
+                  <td>🐶 Luna</td>
+                  <td>Dra. Gómez</td>
+                  <td>Vacunación</td>
+                  <td><span class="badge badge-green">Completada</span></td>
+                  <td>
+                    <div class="td-actions">
+                      <button class="btn btn-sm btn-danger">🗑️ Cancelar</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong>15/03/2026</strong><br /><span
+                      style="color: var(--gray-700); font-size: 0.8rem"
+                      >11:00</span
+                    >
+                  </td>
+                  <td>🐱 Michi</td>
+                  <td>Dr. Ramos</td>
+                  <td>Control general</td>
+                  <td><span class="badge badge-green">Completada</span></td>
+                  <td>
+                    <div class="td-actions">
+                      <button class="btn btn-sm btn-danger">🗑️ Cancelar</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

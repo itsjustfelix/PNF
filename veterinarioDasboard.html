@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="page-vet" class="page dashboard-page active">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-icon">🐾</div>
+          <span class="brand-name"
+            >My<span style="color: var(--blue)">Vet</span></span
+          >
+        </div>
+
+        <div class="sidebar-section">Mi agenda</div>
+        <a class="nav-item active"><span class="nav-icon">🏠</span> Inicio</a>
+        <a class="nav-item" onclick="window.location.href = 'vet-citas.html'"
+          ><span class="nav-icon">📅</span> Mis citas</a
+        >
+
+        <div class="sidebar-section">Clínica</div>
+        <a
+          class="nav-item"
+          onclick="window.location.href = 'vet-consultas.html'"
+          ><span class="nav-icon">💬</span> Consultas</a
+        >
+
+        <div class="sidebar-footer">
+          <div class="user-chip">
+            <div class="avatar">VT</div>
+            <div class="user-info">
+              <div class="uname">Dra. Sofía Gómez</div>
+              <div class="urole">Veterinaria</div>
+            </div>
+          </div>
+          <button
+            class="btn btn-danger btn-block"
+            onclick="window.location.href = 'loggin.html'"
+          >
+            🚪 Cerrar sesión
+          </button>
+        </div>
+      </aside>
+
+      <div class="main-content">
+        <div class="topbar">
+          <h2>Mi Panel – Veterinaria</h2>
+        </div>
+        <div class="content-body">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">📅</div>
+              <div class="stat-label">Citas hoy</div>
+              <div class="stat-value">7</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">✅</div>
+              <div class="stat-label">Atendidas</div>
+              <div class="stat-value">3</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">⏳</div>
+              <div class="stat-label">Pendientes</div>
+              <div class="stat-value">4</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">🐾</div>
+              <div class="stat-label">Pacientes totales</div>
+              <div class="stat-value">48</div>
+            </div>
+          </div>
+
+          <div class="section-card">
+            <h3>💬 Últimas Consultas</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Mascota</th>
+                  <th>Diagnóstico</th>
+                  <th>Fecha</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>🐶 Luna</td>
+                  <td>Otitis leve</td>
+                  <td>Hoy 08:30</td>
+                </tr>
+                <tr>
+                  <td>🐱 Michi</td>
+                  <td>Revisión rutinaria</td>
+                  <td>Ayer 16:00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

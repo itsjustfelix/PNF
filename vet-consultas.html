@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consultas – My Vet Veterinario</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page dashboard-page active">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-icon">🐾</div>
+          <span class="brand-name"
+            >My<span style="color: var(--blue)">Vet</span></span
+          >
+        </div>
+        <div class="sidebar-section">Mi agenda</div>
+        <a
+          class="nav-item"
+          onclick="window.location.href = 'veterinarioDasboard.html'"
+          ><span class="nav-icon">🏠</span> Inicio</a
+        >
+        <a class="nav-item" onclick="window.location.href = 'vet-citas.html'"
+          ><span class="nav-icon">📅</span> Mis citas</a
+        >
+        <div class="sidebar-section">Clínica</div>
+        <a class="nav-item active"
+          ><span class="nav-icon">💬</span> Consultas</a
+        >
+        <div class="sidebar-footer">
+          <div class="user-chip">
+            <div class="avatar">VT</div>
+            <div class="user-info">
+              <div class="uname">Dra. Sofía Gómez</div>
+              <div class="urole">Veterinaria</div>
+            </div>
+          </div>
+          <button
+            class="btn btn-danger btn-block"
+            onclick="window.location.href = 'loggin.html'"
+          >
+            🚪 Cerrar sesión
+          </button>
+        </div>
+      </aside>
+      <div class="main-content">
+        <div class="topbar">
+          <h2>📋 Historial de Consultas</h2>
+          <div class="topbar-actions">
+            <button class="icon-btn">🔔</button>
+            <div class="avatar" style="cursor: default">VT</div>
+          </div>
+        </div>
+        <div class="content-body">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">📋</div>
+              <div class="stat-label">Total consultas</div>
+              <div class="stat-value">24</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">📆</div>
+              <div class="stat-label">Este mes</div>
+              <div class="stat-value">8</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">🐾</div>
+              <div class="stat-label">Pacientes únicos</div>
+              <div class="stat-value">15</div>
+            </div>
+          </div>
+          <div class="filter-bar">
+            <input
+              type="text"
+              placeholder="🔍 Buscar mascota o diagnóstico..."
+            />
+            <select>
+              <option>Todas las especies</option>
+              <option>Canino</option>
+              <option>Felino</option>
+              <option>Ave</option>
+            </select>
+          </div>
+          <div class="section-card">
+            <h3>
+              📋 Consultas realizadas
+              <span
+                style="
+                  font-weight: 400;
+                  color: var(--gray-700);
+                  font-size: 0.85rem;
+                "
+                >(6 resultados)</span
+              >
+            </h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Fecha</th>
+                  <th>Mascota</th>
+                  <th>Especie</th>
+                  <th>Propietario</th>
+                  <th>Diagnóstico</th>
+                  <th>Tratamiento</th>
+                  <th>Ver</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>17/04/2026</td>
+                  <td>🐶 Luna</td>
+                  <td>Canino</td>
+                  <td>Carlos Pérez</td>
+                  <td>Otitis externa leve</td>
+                  <td style="color: var(--gray-700)">
+                    Gotas óticas 2x/día por 7 días
+                  </td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>15/04/2026</td>
+                  <td>🐱 Michi</td>
+                  <td>Felino</td>
+                  <td>Ana Torres</td>
+                  <td>Revisión rutinaria</td>
+                  <td style="color: var(--gray-700)">
+                    Sin tratamiento indicado
+                  </td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>14/04/2026</td>
+                  <td>🐶 Rocky</td>
+                  <td>Canino</td>
+                  <td>Juan Díaz</td>
+                  <td>Dermatitis alérgica</td>
+                  <td style="color: var(--gray-700)">
+                    Antihistamínico + shampoo
+                  </td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>12/04/2026</td>
+                  <td>🐦 Kiwi</td>
+                  <td>Ave</td>
+                  <td>Sofía Ruiz</td>
+                  <td>Pérdida de plumas</td>
+                  <td style="color: var(--gray-700)">Suplemento vitamínico</td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>10/04/2026</td>
+                  <td>🐶 Max</td>
+                  <td>Canino</td>
+                  <td>Pedro López</td>
+                  <td>Gastroenteritis</td>
+                  <td style="color: var(--gray-700)">
+                    Dieta blanda + probiótico
+                  </td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>08/04/2026</td>
+                  <td>🐱 Mishi</td>
+                  <td>Felino</td>
+                  <td>Laura Ríos</td>
+                  <td>Control de peso</td>
+                  <td style="color: var(--gray-700)">
+                    Dieta hipocalórica indicada
+                  </td>
+                  <td>
+                    <button class="btn btn-sm btn-secondary">📄 Ver</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
